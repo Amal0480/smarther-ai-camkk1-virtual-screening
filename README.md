@@ -210,6 +210,6 @@ Faculté de Médecine et de Pharmacie de Marrakech
 Université Cadi Ayyad, Morocco
 
 - LinkedIn: [Amal Ouarzazi](https://www.linkedin.com/in/amal-ouarzazi-1173b823a/)
-- GitHub: [Amal0480]((https://github.com/Amal0480))
+- GitHub: [Amal0480](https://github.com/Amal0480)
 
 For questions, suggestions, or potential collaborations, feel free to contact me through LinkedIn or GitHub.
