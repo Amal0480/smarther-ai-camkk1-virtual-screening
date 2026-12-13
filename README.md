@@ -187,8 +187,29 @@ Large datasets, licensed materials, private challenge information, credentials, 
 
 ## Acknowledgements
 
-Add challenge organizers, collaborators, mentors, and institutional acknowledgements here only after confirming the wording and permissions.
+## Acknowledgements
+
+The author acknowledges the organizers of the IGNIT AI Innovation Challenge for providing the opportunity to develop this project.
+
+This work makes use of publicly available bioactivity and structural resources, including:
+
+- ChEMBL
+- BindingDB
+- ZINC20
+- RCSB Protein Data Bank (PDB)
+
+The author also acknowledges the developers and maintainers of the open-source tools and libraries used in this project, including RDKit, scikit-learn, Python, and Rosetta.
 
 ## Contact
 
-Add a project contact or maintainer address here if you want to make one public. Do not publish a private email address without considering whether you want it exposed publicly.
+## Contact
+
+**Amal OUARZAZI**  
+PhD Student in Molecular Modeling and Artificial Intelligence  
+Faculté de Médecine et de Pharmacie de Marrakech  
+Université Cadi Ayyad, Morocco
+
+- LinkedIn: [Amal Ouarzazi](https://www.linkedin.com/in/amal-ouarzazi-1173b823a/)
+- GitHub: [Amal0480]((https://github.com/Amal0480))
+
+For questions, suggestions, or potential collaborations, feel free to contact me through LinkedIn or GitHub.
