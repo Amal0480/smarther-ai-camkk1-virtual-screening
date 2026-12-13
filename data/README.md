@@ -1,12 +1,30 @@
 # Data
 
-Do not commit raw or restricted ChEMBL, BindingDB, or ZINC20 datasets here unless redistribution is explicitly permitted and the applicable source terms are followed.
+This directory documents the datasets and molecular data
+used in the SmartHer AI CAMKK1 virtual screening workflow.
 
-Instead, document:
-- source and version/release or access date;
-- target and assay filters;
-- units and endpoint transformations (including pIC50 calculation, if used);
-- deduplication and conflict-resolution rules;
-- scripts or instructions to retrieve/recreate the processed dataset where permitted.
+## Data sources
 
-Small, legally shareable example files may be included only after checking their provenance and license.
+The project uses publicly available resources:
+
+- ChEMBL: bioactivity data.
+- BindingDB: protein–ligand binding data.
+- ZINC20: chemical library used for large-scale screening.
+- RCSB Protein Data Bank: CAMKK1 structural data, including PDB 6CCF.
+
+## Directory structure
+
+- `metadata/`: dataset sources, descriptions and data dictionaries.
+- `external/`: original downloaded datasets (not necessarily tracked by Git).
+- `processed/`: curated and processed datasets generated during analysis.
+
+## Data handling
+
+Large original datasets are not stored in this repository.
+The source, version or retrieval date, processing steps and
+file descriptions should be documented whenever available.
+
+## Important note
+
+Only data that may legally and ethically be redistributed
+will be included in the public repository.
