@@ -185,7 +185,6 @@ This README describes the current project summary. A reproducible release should
 
 Large datasets, licensed materials, private challenge information, credentials, and sensitive files are intentionally not included in this starter repository.
 
-## Acknowledgements
 
 ## Acknowledgements
 
@@ -200,7 +199,6 @@ This work makes use of publicly available bioactivity and structural resources, 
 
 The author also acknowledges the developers and maintainers of the open-source tools and libraries used in this project, including RDKit, scikit-learn, Python, and Rosetta.
 
-## Contact
 
 ## Contact
 
