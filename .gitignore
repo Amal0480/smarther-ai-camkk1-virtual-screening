@@ -1,0 +1,50 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Jupyter and editor files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and experiment tracking
+*.log
+wandb/
+mlruns/
+
+# Raw/intermediate data and generated outputs (review before force-adding any file)
+data/raw/
+data/interim/
+data/processed/
+outputs/
+runs/
+
+# Potentially large model artefacts/checkpoints
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+
+# Local databases
+*.sqlite
+*.db
